@@ -1,0 +1,23 @@
+#first{
+    background-color: red;
+    width: 200px;
+    height: 100px;
+}
+.first{
+    background-color: yellow;
+    
+}
+.parent{
+    /* width: 300px; */
+    /* height: 100%; */
+    background-color: green;
+}
+.second{
+display: flex;
+}
+.first1{
+    display: inline-block;
+    background-color: green;
+    color: black;
+
+}
